@@ -1,0 +1,158 @@
+:root{
+    --Red: hsl(0, 78%, 62%);
+    --Cyan: hsl(180, 62%, 55%);
+    --Orange: hsl(34, 97%, 64%);
+    --Blue: hsl(212, 86%, 64%);
+    --Grey-500: hsl(234, 12%, 34%);
+    --Grey-400: hsl(212, 6%, 44%);
+    --White: hsl(0, 0%, 100%);
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(./FMP/Poppins/Poppins-Medium.ttf);
+}
+@font-face {
+    font-family: poppisl;
+    src: url(./FMP/Poppins/Poppins-Thin.ttf);
+}
+@font-face {
+    font-family: poppisT;
+    src: url(./FMP/Poppins/Poppins-Regular.ttf);
+}
+body{
+    margin: 0;
+    font-size: .9375rem;
+    font-family: Poppins;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    color: var(--Grey-400);
+
+    
+}
+
+.full-card{
+    width: 18.75rem ;
+    padding: .725rem;
+    height: 100%;
+    margin: .625rem;
+    justify-content: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 19px;
+    
+    
+}
+
+.card-1{
+    width: 18rem;
+    margin: .625rem;
+    border-radius: .5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);    padding: 1rem;padding-left: 1.6rem;padding-bottom: 3rem;padding-right: 2rem;
+    justify-self: center;
+    border-top: 5px solid var(--Cyan);
+}
+.card-2{
+    width: 18rem;
+    margin: .625rem;
+    border-radius: .5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);    padding: 1rem;padding-left: 1.6rem;padding-bottom: 3rem;padding-right: 2rem;
+    justify-self: center;
+    border-top: 5px solid var(--Red);
+}
+.card-3{
+    width: 18rem;
+    margin: .625rem;
+    border-radius: .5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);    padding: 1rem;padding-left: 1.6rem;padding-bottom: 3rem;padding-right: 2rem;
+    justify-self: center;
+    border-top: 5px solid var(--Orange);
+}
+.card-4{
+    width: 18rem;
+    margin: .625rem;
+    border-radius: .5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);    padding: 1rem;padding-left: 1.6rem;padding-bottom: 3rem;padding-right: 2rem;
+    justify-self: center;
+    border-top: 5px solid var(--Blue);
+}
+.intro{
+    text-align: center;
+}
+h1{
+    padding: 1rem;
+}
+.Icon{
+    display: flex;
+    justify-self: flex-end;
+}
+
+h1 .lightheading{
+    font-size: 1.25rem;
+    font-family: poppisl;
+    color: var(--Grey-500);
+    text-align: center;
+
+
+}
+h1 .boldheading{
+    font-size: 1.25rem;
+    text-align: center;
+    color: var(--Grey-500);
+}
+
+h2{
+    font-size: 1.2rem;
+    color: var(--Grey-500);
+}
+
+p{
+    font-family: poppisT;
+}
+
+.card-1 p, .card-2 p, .card-3 p, .card-4 p{
+    font-size: .8rem;
+}
+
+@media(min-width: 775px){
+
+    .card-1{
+        grid-area: super;
+        
+    }
+    .card-2{
+        grid-area: team;
+
+    }
+    .card-3{
+        grid-area: karma;
+    }
+    .card-4{
+       grid-area: calc;
+    }
+ .full-card{
+    width: 100%;
+ }   
+ .column{
+    display: flex;
+    flex-direction: column;
+ }
+ .row{
+    display: grid;
+    grid-template-areas: "super team calc" "super karma calc";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:2rem;
+    align-items: center;
+ }
+ .intro{
+    width: 32rem;
+ }
+}
+
+
+
+
